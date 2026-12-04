@@ -3,21 +3,22 @@
 
 <h3> 👨🏻‍💻 About Me </h3>
 
-- 🔭 &nbsp; I'm currently looking for a new job, focusing on React.js, Next.js, and React Native.
-- 🚀 &nbsp; Building [Buy or Bye](https://buyorbye.minhvo.site/vi/?utm_source=github&utm_medium=profile&utm_campaign=evergreen): post what you're about to buy (or watch, play, eat, visit) and the community votes Buy it or Bye. 4 languages, installable PWA, MCP-ready for AI agents.
-- 🤔 &nbsp; Exploring advanced frontend technologies and continuously improving project performance and user experience.
+- 🔭 &nbsp; I'm currently a Senior AI & Full-Stack Engineer at Neurond AI
+- 🚀 &nbsp; Building [Buy or Bye](https://buyorbye.minhvo.site/vi/?utm_source=github&utm_medium=profile&utm_campaign=evergreen) | [Puzzle Arena](https://arena.annamlabs.com/) | [AnNam Labs](https://annamlabs.com/) | [Hoa Tươi Đà Nẵng Nhà Nhi](https://hoatuoidanangnhanhi.com/) | [Lumorapic](https://lumorapic.com/)
+- 🤔 &nbsp; Exploring RAG/LLM systems, MCP, and AI-Native workflows with agent coding tools.
 - 🎓 &nbsp; Graduated with a Bachelor's degree in Software Engineering from Hue University of Sciences.
-- 💼 &nbsp; Experienced in SaaS, e-commerce, and mobile app development with a strong background in JavaScript, TypeScript, and GraphQL.
-- ✍️ &nbsp; Passionate about mentoring and training junior developers, as well as gaming and personal development.
+- 💼 &nbsp; 8 years in SaaS, Gen AI, e-commerce, and mobile apps — full-stack with TypeScript, React/Next.js, NestJS, and React Native, plus DevOps (Docker, Kubernetes, Terraform, CI/CD)
+- ✍️ &nbsp; Coaching and consulting on AI-Native SDLC and AI harness engineering; passionate about mentor, as well as gaming and personal development.
 - ☕ &nbsp; I believe a perfect cup of coffee is the ultimate solution for any stress.
 
 <h3>🛠 Tech Stack</h3>
 
-- 💻 &nbsp; ReactJS | NextJS | Redux | JavaScript | TypeScript | GraphQL | RESTful APIs
+- 💻 &nbsp; ReactJS | NextJS | Redux | JavaScript | TypeScript | GraphQL | RESTful APIs | Electron | Rust
 - 🖍️ &nbsp; Tailwind CSS | Chakra UI | Shadcn UI | SCSS | styled-components
-- 📱 &nbsp; React Native | Android Studio
-- 🔧 &nbsp; Firebase Services | Visual Studio Code | Git | AWS S3 | AWS AppSync
+- 📱 &nbsp; React Native | Android Studio | Xcode
+- 🔧 &nbsp; Firebase Services | Visual Studio Code | Git | AWS | Azure
 - 🖥 &nbsp; Jira | Trello | Figma | Photoshop
+- ✨ &nbsp; Claude Code | Codex | Grok build | Antigravity | Deepseek Harness | Qwen | Opencode
 
 
 
